@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recharge</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="screen">
+
+    <!-- Header -->
+    <div class="header">
+        <span class="back">←</span>
+        <span class="title">Balance Recharge</span>
+    </div>
+
+    <!-- Recharge For Card -->
+    <div class="card">
+        <div class="section-title">Recharge For</div>
+
+        <div class="toggle">
+            <button id="myBtn" class="active" onclick="selectOption('my')">My Number</button>
+            <button id="anotherBtn" onclick="selectOption('another')">Another Number</button>
+        </div>
+
+        <!-- Phone input -->
+        <div id="phoneBox" class="hidden">
+            <input id="phoneInput" type="text" placeholder="Enter phone number">
+        </div>
+
+        <!-- Balance -->
+        <div class="balance-box">
+            <p>Current Balance</p>
+            <h2>EGP {{ balance }}</h2>
+        </div>
+    </div>
+
+    <!-- Subscription Card -->
+    <div class="card small-card">
+        <div class="sub-content">
+            <div class="icon">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS92Da5g7v4gfAvF_vbSG4bIZpGcNy7A4XPjA&s" alt="icon">
+            </div>
+            <div>
+                <div>Balance details & Subscription</div>
+                <small>View subscriptions before recharge</small>
+            </div>
+            <div class="arrow">›</div>
+        </div>
+    </div>
+
+    <!-- Recharge Amount (OUTSIDE card now) -->
+    <div class="section-title">Recharge Amount</div>
+
+    <div class="amount-container">
+        <input id="amount" type="number" placeholder="Amount to pay">
+
+        <div class="arrows">⇄</div>
+
+        <input id="balanceInput" type="number" placeholder="Balance">
+    </div>
+
+</div>
+
+<!-- Bottom Button -->
+<div class="bottom-bar">
+    <div class="pay-btn" onclick="recharge()">Proceed to payment</div>
+</div>
+
+<script>
+    const initialBalance = {{ balance }};
+</script>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

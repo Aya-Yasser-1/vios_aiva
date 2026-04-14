@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+}
+
+/* Screen */
+.screen {
+    max-width: 400px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* Header */
+.header {
+    display: grid;
+    grid-template-columns: 40px 1fr 40px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.back {
+    font-size: 22px;
+    cursor: pointer;
+    text-align: left;
+}
+
+/* Cards */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.small-card {
+    padding: 12px;
+}
+
+/* Section title */
+.section-title {
+    font-weight: bold;
+    margin: 15px 5px 8px;
+}
+
+/* Toggle */
+.toggle {
+    display: flex;
+    gap: 10px;
+}
+
+.toggle button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+.toggle .active {
+    background: #0b6e6e;
+    color: white;
+    border: none;
+}
+
+/* Phone input */
+.hidden {
+    display: none;
+    margin-top: 10px;
+}
+
+.hidden input {
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Balance */
+.balance-box {
+    background: #eef5f7;
+    margin-top: 12px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.balance-box h2 {
+    margin: 5px 0 0;
+    color: #0b6e6e;
+}
+
+/* Subscription */
+.sub-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.icon {
+    margin-right: 10px;
+}
+
+.arrow {
+    font-size: 18px;
+}
+
+/* Amount container (FIXED DESIGN) */
+.amount-container {
+    background: #eaeaea;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.amount-container input {
+    flex: 1;
+    width: 130px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+/* Arrow */
+.arrows {
+    font-size: 18px;
+}
+
+.icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Bottom bar */
+.bottom-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    max-width: 400px;
+    margin: auto;
+    padding: 15px;
+    background: #f3f3f3;
+    z-index: 1000;
+}
+
+/* Centered button */
+.pay-btn {
+    background: #e88c8c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    width: 90%;
+    margin: auto;
+    cursor: pointer; 
+}
+
+.pay-btn:hover {
+    background: #d96f6f;
+    transform: scale(1.02);
+}
+
+/* NEW FIX: ensures proper vertical stacking */
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
